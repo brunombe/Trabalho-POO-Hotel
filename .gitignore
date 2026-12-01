@@ -1,0 +1,6 @@
+target/
+dados.dat
+*.iml
+.idea/
+.vscode/
+.DS_Store
