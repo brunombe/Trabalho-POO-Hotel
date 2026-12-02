@@ -59,6 +59,7 @@ public class PrincipalProduto {
                             }
                             case 2 -> {
                                 double novoPreco = Console.readDouble("Digite o novo preço: ");
+                                // mudar o preço aqui não mexe nos consumos já lançados
                                 umProduto.setPreco(novoPreco);
                                 System.out.println('\n' + "Alteração de preço efetuada com sucesso!");
                             }

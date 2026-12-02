@@ -19,6 +19,7 @@ public class Consumo implements Serializable {
         this.quantidade = quantidade;
         this.hospedagem = hospedagem;
         this.produto = produto;
+        // já puxa o preço e a hora atuais na criação
         this.dataHora = LocalDateTime.now();
         this.preco = produto != null ? produto.getPreco() : 0;
     }

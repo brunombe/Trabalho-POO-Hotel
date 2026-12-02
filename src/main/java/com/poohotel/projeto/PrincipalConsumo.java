@@ -42,6 +42,7 @@ public class PrincipalConsumo {
                 case 1 -> {
                     String cpf = Console.readLine('\n' + "Digite o CPF do cliente: ");
                     try {
+                        // filtra só as hospedagens em aberto que já fizeram check-in
                         List<Hospedagem> emAberto = new ArrayList<>();
                         for (Hospedagem h : hospedagemService.recuperarHospedagensEmAbertoPorCliente(cpf)) {
                             if (h.getDataHoraEntradaReal() != null) {
@@ -127,6 +128,7 @@ public class PrincipalConsumo {
         }
     }
 
+    // Enter direto usa 1 como quantidade padrão
     private int lerQuantidade() {
         while (true) {
             String texto = Console.readLine("Digite a quantidade consumida (Enter para 1): ");

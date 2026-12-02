@@ -19,6 +19,7 @@ public class ProdutoService {
 
     public Produto remover(int id) {
         Produto produto = recuperar(id);
+        // só deixa apagar se nenhum consumo estiver usando esse produto
         if (produto.getConsumos().isEmpty()) {
             return produtoDao.remover(id)
                 .orElseThrow(() -> new EntidadeNaoEncontradaException(

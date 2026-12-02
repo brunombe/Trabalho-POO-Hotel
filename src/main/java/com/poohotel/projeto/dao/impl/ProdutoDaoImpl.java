@@ -8,6 +8,7 @@ import java.util.List;
 
 public class ProdutoDaoImpl extends DaoGenericoImpl<Produto> implements ProdutoDao {
 
+    // ordena sem alterar a ordem original do map
     @Override
     public List<Produto> recuperarProdutosOrdenadosPorNome() {
         return map.values()
